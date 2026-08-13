@@ -1,9 +1,10 @@
 # FFmpeg source snapshot and provenance
 
 This directory contains an unmodified source snapshot of the FFmpeg core revision identified by
-the ready-made Windows build currently selected for Sequora Forge. It contains source code only.
-It does not contain `ffmpeg.exe`, `ffprobe.exe`, DLLs, static libraries, installers, object files,
-or any binary produced by a compiler.
+the ready-made Windows build currently selected for Sequora Forge. It contains only the uncompiled
+upstream source distribution: code, build definitions, documentation, licenses, and upstream test
+fixtures. It does not contain `ffmpeg.exe`, `ffprobe.exe`, DLLs, static libraries, installers,
+object files, or any binary produced by a compiler.
 
 ## Snapshot identity
 

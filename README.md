@@ -66,8 +66,9 @@ The initial distribution prepared for Sequora Forge uses:
 
 The exact FFmpeg core snapshot identified by that build is mirrored under
 [`ffmpeg/source`](ffmpeg/source), with machine-readable provenance in
-[`ffmpeg/SOURCE_PROVENANCE.json`](ffmpeg/SOURCE_PROVENANCE.json). The mirror contains source only;
-it contains no FFmpeg executables, DLLs, compiled libraries, object files, or installers.
+[`ffmpeg/SOURCE_PROVENANCE.json`](ffmpeg/SOURCE_PROVENANCE.json). The mirror contains only the
+uncompiled upstream source distribution; it contains no FFmpeg executables, DLLs, compiled
+libraries, object files, or installers.
 
 The core snapshot is not represented as the complete corresponding source for the static Gyan
 `full_build`. That binary also incorporates external libraries such as x264 and x265, and Gyan's
