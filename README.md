@@ -16,6 +16,9 @@ place locally on the user's computer.
 Approved versions will be available on the
 [Releases](https://github.com/Sequora-Tools/sequora-forge-releases/releases) page.
 
+Version `1.0.0` is the first stable public release. Earlier `0.x` versions were internal
+development or beta builds and are not published in this repository.
+
 Each stable release must provide:
 
 - a complete Windows installer;
@@ -90,9 +93,15 @@ open-source license.
 
 ## Security and code signing
 
-Binaries may be distributed without an Authenticode signature during the initial phase. Windows
-may therefore display reputation or SmartScreen warnings. The name “Sync” is an operational choice
-based on Microsoft Defender testing; it is not a promise to bypass Windows security mechanisms.
+The current Windows executables and installer are distributed without an Authenticode digital
+signature. Their official filenames do not include an `unsigned` label. Because the binaries are
+not signed and may not yet have established Windows reputation, Microsoft Defender SmartScreen can
+display an unknown-publisher or reputation warning during download or installation. This warning
+does not by itself establish that a file is malicious, but users should not ignore security
+signals without verifying the download source and published hash.
+
+The name “Sync” is an operational choice based on Microsoft Defender testing; it is not a promise
+to bypass Windows security mechanisms or SmartScreen.
 
 Download files only from this official repository and verify `SHA256SUMS.txt`. Do not disclose
 suspected vulnerabilities in public issues; see [SECURITY.md](SECURITY.md).
