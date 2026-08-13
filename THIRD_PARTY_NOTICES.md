@@ -13,9 +13,15 @@ with their respective owners.
   https://github.com/FFmpeg/FFmpeg/commit/9047fa1b08
 - License reported with this static full build: GNU GPL version 3 or later.
 
-The unmodified license text and distributor build README are in [licenses](licenses/). Every
-release containing the binaries must also attach the exact corresponding-source package required
-for that distributed build and covered libraries.
+The unmodified license text and distributor build README are in [licenses](licenses/). The exact
+FFmpeg core revision identified by the distributor is mirrored, without compiled binaries, under
+[`ffmpeg/source`](ffmpeg/source); its provenance and audit are documented in
+[`ffmpeg/README.md`](ffmpeg/README.md).
+
+That core snapshot is only part of the source coverage for the selected static full build. Every
+release containing the binaries must also provide the exact covered external-library sources and
+applicable build material. The current public mirror does not yet satisfy that complete-source
+gate and must not be used to claim otherwise.
 
 FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project. Sequora Forge is not
 affiliated with or endorsed by the FFmpeg project or gyan.dev.
@@ -28,4 +34,3 @@ NSIS. The installer carries the notices and license files selected during the re
 packaging process.
 
 Third-party license terms prevail over any inconsistent summary in this document.
-

@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "component": "FFmpeg core",
+  "upstream_repository": "https://github.com/FFmpeg/FFmpeg",
+  "upstream_commit": "9047fa1b084f76b1b4d065af2d743df1b40dfb56",
+  "upstream_tree": "b6e52ac6fc8cf5f12ee90e5385566824829ad113",
+  "upstream_archive_url": "https://github.com/FFmpeg/FFmpeg/archive/9047fa1b084f76b1b4d065af2d743df1b40dfb56.zip",
+  "upstream_archive_sha256": "422b7239139428ea17c20d2220ebb6b029cc4c727b4bc465c6a6f9a34b18aa71",
+  "imported_at_utc": "2026-08-13T23:55:00Z",
+  "source_directory": "source",
+  "source_file_count": 10131,
+  "source_file_bytes": 88124228,
+  "binary_exclusion_audit": {
+    "pe_mz_signature_count": 0,
+    "compiled_or_installer_extension_count": 0,
+    "files_over_50_mib": 0
+  },
+  "selected_binary_provenance": {
+    "distributor": "Gyan Doshi / gyan.dev",
+    "release": "https://github.com/GyanD/codexffmpeg/releases/tag/8.1",
+    "identification": "ffmpeg version 8.1-full_build-www.gyan.dev",
+    "reported_license": "GNU GPL version 3 or later"
+  },
+  "coverage": {
+    "ffmpeg_core_exact_revision": true,
+    "external_library_sources_complete": false,
+    "exact_distributor_build_scripts_available": false,
+    "complete_corresponding_source_for_selected_full_build": false
+  }
+}
